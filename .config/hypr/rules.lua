@@ -78,6 +78,7 @@ hl.window_rule {
 hl.layer_rule {
   name = 'fuzzel',
   blur = true,
+  no_anim = true,
   ignore_alpha = 0,
   match = { namespace = 'launcher' },
 }
