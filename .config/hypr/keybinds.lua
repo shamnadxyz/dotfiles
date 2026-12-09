@@ -20,7 +20,6 @@ end)
 
 hl.bind(mod .. ' + D', hl.dsp.exec_cmd(pickers.app))
 hl.bind(mod .. ' + E', hl.dsp.exec_cmd(apps.file_manager))
-hl.bind(mod .. ' + B', hl.dsp.exec_cmd(apps.browser))
 hl.bind(mod .. ' + W', hl.dsp.exec_cmd(pickers.window))
 hl.bind(mod .. ' + SHIFT + M', hl.dsp.exec_cmd(apps.music))
 hl.bind(mod .. ' + SHIFT + P', hl.dsp.exec_cmd(pickers.power))
