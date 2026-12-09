@@ -40,27 +40,26 @@ pick_action() {
 exec_action() {
   local action
   action="$1"
-  # Executes the corresponding system command based on the user's selection.
   case "$action" in
-  poweroff)
-    poweroff
-    ;;
-  reboot)
-    reboot
-    ;;
-  suspend)
-    systemctl suspend
-    ;;
-  hibernate)
-    systemctl hibernate
-    ;;
-  lock)
-    lockscreen
-    ;;
-  *)
-    fyi "Invalid option"
-    exit 1
-    ;;
+    poweroff)
+      poweroff
+      ;;
+    reboot)
+      reboot
+      ;;
+    suspend)
+      systemctl suspend
+      ;;
+    hibernate)
+      systemctl hibernate
+      ;;
+    lock)
+      lockscreen
+      ;;
+    *)
+      fyi "Power menu" "invalid option '$action'"
+      exit 1
+      ;;
   esac
 }
 
