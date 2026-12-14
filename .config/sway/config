@@ -18,7 +18,7 @@ set $right l
 
 set $terminal foot -c ~/.config/foot/minimal.ini
 set $menu fuzzel
-set $fileManager $terminal --app-id lf -T lf lf
+set $fileManager $terminal --app-id yazi -T yazi yazi
 set $toggle_waybar pkill -SIGUSR1 waybar
 
 ### Output configuration
